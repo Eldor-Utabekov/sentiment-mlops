@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+# We ignore the files, but the ! ensures .gitkeep stays tracked
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# MLflow and Experiment Tracking
+# We ignore everything inside mlruns, but keep the folder itself
+mlruns/*
+!mlruns/.gitkeep
+mlflow.db
+.pytest_cache/
+
+# Environments and Virtual Envs
+venv/
+env/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
